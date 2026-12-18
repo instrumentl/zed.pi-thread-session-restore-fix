@@ -1,0 +1,35 @@
+{
+  "name": "zed-pi-thread-session-restore-fix",
+  "version": "0.1.0",
+  "description": "Native Pi session ID sync and restart recovery picker for Zed Terminal Threads",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/instrumentl/zed.pi-thread-session-restore-fix.git"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "zed",
+    "session-restore"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "zed-pi-thread": "./bin/zed-pi-thread.sh",
+    "zed-pi-setup": "./bin/zed-pi-setup.sh"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/zed-pi-picker.test.mjs"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/zed-terminal-sync.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
