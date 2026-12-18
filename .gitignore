@@ -2,3 +2,7 @@ node_modules/
 .DS_Store
 *.log
 .tmp/
+
+.pi
+PLAN*.md
+ANALYSIS*.md
